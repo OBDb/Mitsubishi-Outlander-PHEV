@@ -596,7 +596,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "cmd": {"22": "4002"}, "freq": 0.25, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "OPHEV_RPM", "path": "Movement", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Engine speed"}
+    {"id": "OPHEV_RPM", "path": "Movement", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "DA2D", "rax": "2D", "cmd": {"22": "4B00"}, "freq": 0.25, "filter": { "from": 2021 }, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
