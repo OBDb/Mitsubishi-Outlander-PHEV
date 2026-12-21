@@ -614,7 +614,7 @@
   "signals": [
     {"id": "OPHEV_RR_VSS", "path": "Movement", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "DB33", "rax": "DB", "dbg": true, "cmd": {"22": "01D1"}, "freq": 5,
+{ "hdr": "DB33", "rax": "DB", "cmd": {"22": "01D1"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "OPHEV_RAW_DB_01D1", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of DB 22 01D1", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of charge."}
   ]},
