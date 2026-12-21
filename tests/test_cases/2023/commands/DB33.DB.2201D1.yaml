@@ -2,4 +2,7 @@ command_id: DB33.DB.2201D1
 test_cases:
 - expected_values:
     OPHEV_RAW_DB_01D1: 0
+  response: 18DAF1DB056201D10090
+- expected_values:
+    OPHEV_RAW_DB_01D1: 0
   response: 18DAF1DB056201D100A6
