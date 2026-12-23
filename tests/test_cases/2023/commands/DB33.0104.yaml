@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     LOAD_PCT: 0
   response: 18DAF11503410400
+- expected_values:
+    LOAD_PCT: 23.92157
+  response: 18DAF1150341043D
+- expected_values:
+    LOAD_PCT: 32.94118
+  response: 18DAF11503410454
+- expected_values:
+    LOAD_PCT: 66.66667
+  response: 18DAF115034104AA
