@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     OPHEV_ODO_743: 59946
   response: 76306620E0100EA2A
+- expected_values:
+    OPHEV_ODO_743: 60229
+  response: 76306620E0100EB45
